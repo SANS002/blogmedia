@@ -88,7 +88,7 @@ The application uses PostgreSQL with four main tables:
 
 The following screenshot illustrates the database schema, primary keys, foreign keys, and relationships between the tables.
 
-![BlogMedia Database Design](docs/images/db_design_screenshot.png)
+![BlogMedia Database Design](docs/db_design_screenshot.png)
 
 ### 4.1 Users Table
 
